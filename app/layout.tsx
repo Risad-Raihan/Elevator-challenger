@@ -4,6 +4,7 @@ import { GeistSans } from "geist/font/sans"
 import { GeistMono } from "geist/font/mono"
 import { Playfair_Display, Source_Sans_3 } from "next/font/google"
 import "./globals.css"
+import ScrollProgress from "@/components/ScrollProgress"
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -47,7 +48,10 @@ html {
 }
         `}</style>
       </head>
-      <body>{children}</body>
+      <body>
+        <ScrollProgress />
+        {children}
+      </body>
     </html>
   )
 }

@@ -157,3 +157,47 @@
 	.reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
 	.reveal.in-view { opacity: 1; transform: translateY(0); }
 }
+
+/* Neon glow effect - updated for better visibility */
+.neon-glow {
+  transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.neon-glow:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 8px oklch(0.35 0 0 / 0.3), 0 0 15px oklch(0.35 0 0 / 0.2);
+}
+
+.dark .neon-glow:hover {
+  box-shadow: 0 0 8px oklch(1 0 0 / 0.4), 0 0 15px oklch(1 0 0 / 0.3);
+}
+
+/* Modern nav link underline effect */
+.nav-link-underline {
+  position: relative;
+  text-decoration: none;
+  padding-bottom: 8px; /* To make space for the underline */
+  transition: color 0.3s ease;
+}
+
+.nav-link-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transform-origin: bottom right;
+  transition: transform 0.4s cubic-bezier(0.86, 0, 0.07, 1);
+}
+
+.nav-link-underline:hover {
+  color: var(--accent);
+}
+
+.nav-link-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}

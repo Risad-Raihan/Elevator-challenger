@@ -7,6 +7,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Building2, Wrench, Zap, Shield, Users, Award, Phone, Mail, MapPin } from "lucide-react"
 import Reveal from "@/components/Reveal"
+import Counter from "@/components/Counter"
 
 export default function HomePage() {
   return (
@@ -20,22 +21,22 @@ export default function HomePage() {
               <span className="text-2xl font-bold font-[family-name:var(--font-playfair)]">Challenger Elevator</span>
             </div>
             <nav className="hidden md:flex space-x-8">
-              <a href="#home" className="hover:text-accent transition-colors border-b-2 border-transparent pb-1 hover:border-accent">
+              <a href="#home" className="nav-link-underline">
                 Home
               </a>
-              <a href="#about" className="hover:text-accent transition-colors border-b-2 border-transparent pb-1 hover:border-accent">
+              <a href="#about" className="nav-link-underline">
                 About
               </a>
-              <a href="#products" className="hover:text-accent transition-colors border-b-2 border-transparent pb-1 hover:border-accent">
+              <a href="#products" className="nav-link-underline">
                 Products
               </a>
-              <a href="#services" className="hover:text-accent transition-colors border-b-2 border-transparent pb-1 hover:border-accent">
+              <a href="#services" className="nav-link-underline">
                 Services
               </a>
-              <a href="#designer" className="hover:text-accent transition-colors border-b-2 border-transparent pb-1 hover:border-accent">
+              <a href="#designer" className="nav-link-underline">
                 Lift Designer
               </a>
-              <a href="#contact" className="hover:text-accent transition-colors border-b-2 border-transparent pb-1 hover:border-accent">
+              <a href="#contact" className="nav-link-underline">
                 Contact
               </a>
             </nav>
@@ -85,7 +86,7 @@ export default function HomePage() {
 
 
       {/* Trusted by Leaders Section */}
-      <section className="py-16 bg-gradient-to-r from-primary/5 via-accent/5 to-background overflow-hidden">
+      <section className="py-16 bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 overflow-hidden">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold font-[family-name:var(--font-playfair)] text-foreground mb-4">
@@ -96,49 +97,25 @@ export default function HomePage() {
           </div>
 
           {/* Animated logo carousel */}
-          <div className="relative">
-            <div className="flex animate-scroll space-x-12 items-center">
-              {/* Repeat logos for seamless animation */}
-              <div className="flex space-x-12 items-center min-w-max">
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Government Projects
-                </div>
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Private Sector
-                </div>
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Commercial Buildings
-                </div>
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Residential Complex
-                </div>
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Hotels & Resorts
-                </div>
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Medical Centers
-                </div>
+          <div className="relative group">
+            <div className="flex animate-scroll group-hover:[animation-play-state:paused] space-x-16 items-center">
+              {/* Logos */}
+              <div className="flex space-x-16 items-center min-w-max">
+                <img src="/brac.png" alt="BRAC Logo" className="h-16 object-contain" />
+                <img src="/army.png" alt="Bangladesh Army Logo" className="h-16 object-contain" />
+                <img src="/hatil.png" alt="Hatil Logo" className="h-16 object-contain" />
+                <img src="/railway.png" alt="Bangladesh Railway Logo" className="h-16 object-contain" />
+                <img src="/DU.png" alt="Dhaka University Logo" className="h-16 object-contain" />
+                <img src="/niloy.png" alt="Niloy Motors Logo" className="h-16 object-contain" />
               </div>
               {/* Duplicate for seamless loop */}
-              <div className="flex space-x-12 items-center min-w-max">
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Government Projects
-                </div>
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Private Sector
-                </div>
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Commercial Buildings
-                </div>
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Residential Complex
-                </div>
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Hotels & Resorts
-                </div>
-                <div className="h-16 w-32 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                  Medical Centers
-                </div>
+              <div className="flex space-x-16 items-center min-w-max">
+                <img src="/brac.png" alt="BRAC Logo" className="h-16 object-contain" />
+                <img src="/army.png" alt="Bangladesh Army Logo" className="h-16 object-contain" />
+                <img src="/hatil.png" alt="Hatil Logo" className="h-16 object-contain" />
+                <img src="/railway.png" alt="Bangladesh Railway Logo" className="h-16 object-contain" />
+                <img src="/DU.png" alt="Dhaka University Logo" className="h-16 object-contain" />
+                <img src="/niloy.png" alt="Niloy Motors Logo" className="h-16 object-contain" />
               </div>
             </div>
           </div>
@@ -153,15 +130,15 @@ export default function HomePage() {
             <div className="lg:col-span-5">
               <div className="relative aspect-[4/5] rounded-xl overflow-hidden shadow-xl ring-1 ring-border">
                 <img
-                  src="/modern-corporate-elevator.png"
+                  src="/lift2.jpg"
                   alt="Challenger Elevator office and installations"
                   className="h-full w-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent" />
+                
               </div>
             </div>
             <div className="lg:col-span-7">
-              <Card className="border border-border/60 shadow-sm">
+              <Card className="border border-border/60 shadow-sm neon-glow">
                 <CardHeader>
                   <CardTitle className="text-4xl font-[family-name:var(--font-playfair)]">About Challenger Elevator</CardTitle>
                   <div className="h-1.5 w-16 bg-gradient-to-r from-primary to-accent rounded-full mt-2"></div>
@@ -188,25 +165,25 @@ export default function HomePage() {
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
                       <Card className="border border-border/60 bg-gradient-to-br from-primary/5 to-accent/5">
                         <CardContent className="py-6 text-center">
-                          <div className="text-3xl font-bold font-[family-name:var(--font-playfair)]">20+</div>
+                          <Counter to={30} suffix="+" className="text-3xl font-bold font-[family-name:var(--font-playfair)]" />
                           <div className="text-xs sm:text-sm text-muted-foreground">Years of Excellence</div>
                         </CardContent>
                       </Card>
                       <Card className="border border-border/60 bg-gradient-to-br from-primary/5 to-accent/5">
                         <CardContent className="py-6 text-center">
-                          <div className="text-3xl font-bold font-[family-name:var(--font-playfair)]">700+</div>
+                          <Counter to={1000} suffix="+" className="text-3xl font-bold font-[family-name:var(--font-playfair)]" />
                           <div className="text-xs sm:text-sm text-muted-foreground">Elevators Installed</div>
                         </CardContent>
                       </Card>
                       <Card className="border border-border/60 bg-gradient-to-br from-primary/5 to-accent/5">
                         <CardContent className="py-6 text-center">
-                          <div className="text-3xl font-bold font-[family-name:var(--font-playfair)]">3</div>
+                          <Counter to={3} className="text-3xl font-bold font-[family-name:var(--font-playfair)]" />
                           <div className="text-xs sm:text-sm text-muted-foreground">Regional Offices</div>
                         </CardContent>
                       </Card>
                       <Card className="border border-border/60 bg-gradient-to-br from-primary/5 to-accent/5">
                         <CardContent className="py-6 text-center">
-                          <div className="text-3xl font-bold font-[family-name:var(--font-playfair)]">99.9%</div>
+                          <Counter to={99.9} decimals={1} suffix="%" className="text-3xl font-bold font-[family-name:var(--font-playfair)]" />
                           <div className="text-xs sm:text-sm text-muted-foreground">Uptime Guarantee</div>
                         </CardContent>
                       </Card>
@@ -218,6 +195,92 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      {/* Services Overview */}
+      <section id="services" className="py-20 relative" style={{backgroundImage: "url('/new_bg.jpg')", backgroundSize: 'cover', backgroundPosition: 'center'}}>
+        <div className="absolute inset-0 bg-black/50" />
+        <div className="container mx-auto px-4 relative">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold font-[family-name:var(--font-playfair)] text-white mb-4">
+              Comprehensive Elevator Solutions
+            </h2>
+            <div className="h-1.5 w-16 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
+            <p className="text-xl text-white/80 max-w-2xl mx-auto">
+              From installation to modernization, we provide end-to-end elevator services that meet the highest industry
+              standards.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <Reveal>
+              <Card className="hover:shadow-lg hover:-translate-y-0.5 transition-all neon-glow bg-white/10 border-white/20 text-white">>
+                <CardHeader>
+                  <Building2 className="h-12 w-12 text-white mb-4" />
+                  <CardTitle className="font-[family-name:var(--font-playfair)]">New Installation</CardTitle>
+                  <CardDescription className="text-white/80">
+                    State-of-the-art elevator systems designed for modern commercial buildings
+                  </CardDescription>
+                </CardHeader>
+              </Card>
+            </Reveal>
+
+            <Reveal delayMs={80}>
+              <Card className="hover:shadow-lg hover:-translate-y-0.5 transition-all neon-glow bg-white/10 border-white/20 text-white">>
+                <CardHeader>
+                  <Wrench className="h-12 w-12 text-white mb-4" />
+                  <CardTitle className="font-[family-name:var(--font-playfair)]">Maintenance & Repair</CardTitle>
+                  <CardDescription className="text-white/80">24/7 maintenance services ensuring optimal performance and safety</CardDescription>
+                </CardHeader>
+              </Card>
+            </Reveal>
+
+            <Reveal delayMs={160}>
+              <Card className="hover:shadow-lg hover:-translate-y-0.5 transition-all neon-glow bg-white/10 border-white/20 text-white">>
+                <CardHeader>
+                  <Zap className="h-12 w-12 text-white mb-4" />
+                  <CardTitle className="font-[family-name:var(--font-playfair)]">Modernization</CardTitle>
+                  <CardDescription className="text-white/80">
+                    Upgrade existing elevators with cutting-edge technology and efficiency
+                  </CardDescription>
+                </CardHeader>
+              </Card>
+            </Reveal>
+
+            <Reveal delayMs={240}>
+              <Card className="hover:shadow-lg hover:-translate-y-0.5 transition-all neon-glow bg-white/10 border-white/20 text-white">>
+                <CardHeader>
+                  <Shield className="h-12 w-12 text-white mb-4" />
+                  <CardTitle className="font-[family-name:var(--font-playfair)]">Safety Inspections</CardTitle>
+                  <CardDescription className="text-white/80">Comprehensive safety audits and compliance certifications</CardDescription>
+                </CardHeader>
+              </Card>
+            </Reveal>
+
+            <Reveal delayMs={320}>
+              <Card className="hover:shadow-lg hover:-translate-y-0.5 transition-all neon-glow bg-white/10 border-white/20 text-white">>
+                <CardHeader>
+                  <Users className="h-12 w-12 text-white mb-4" />
+                  <CardTitle className="font-[family-name:var(--font-playfair)]">Consulting Services</CardTitle>
+                  <CardDescription className="text-white/80">Expert guidance on elevator planning and building integration</CardDescription>
+                </CardHeader>
+              </Card>
+            </Reveal>
+
+            <Reveal delayMs={400}>
+              <Card className="hover:shadow-lg hover:-translate-y-0.5 transition-all neon-glow bg-white/10 border-white/20 text-white">>
+                <CardHeader>
+                  <Award className="h-12 w-12 text-white mb-4" />
+                  <CardTitle className="font-[family-name:var(--font-playfair)]">Emergency Response</CardTitle>
+                  <CardDescription className="text-white/80">Rapid response team available 24/7 for emergency situations</CardDescription>
+                </CardHeader>
+              </Card>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+
+
+
 
       {/* Regional Offices Section */}
       <section className="py-20 bg-gradient-to-br from-accent/10 via-primary/5 to-background">
@@ -239,9 +302,9 @@ export default function HomePage() {
               <TabsTrigger value="sylhet">Sylhet</TabsTrigger>
             </TabsList>
 
-            <TabsContent value="dhaka" className="mt-8">
+            <TabsContent value="dhaka" className="mt-8 opacity-0 data-[state=active]:opacity-100 transition-opacity duration-300">
               <div className="grid lg:grid-cols-2 gap-6">
-                <Card className="h-full">
+                <Card className="h-full neon-glow">
                   <CardHeader>
                     <CardTitle className="font-[family-name:var(--font-playfair)]">Dhaka - Head Office</CardTitle>
                     <CardDescription>Main operations center with full service capabilities</CardDescription>
@@ -292,9 +355,9 @@ export default function HomePage() {
               </div>
             </TabsContent>
 
-            <TabsContent value="chattogram" className="mt-8">
+            <TabsContent value="chattogram" className="mt-8 opacity-0 data-[state=active]:opacity-100 transition-opacity duration-300">
               <div className="grid lg:grid-cols-2 gap-6">
-                <Card className="h-full">
+                <Card className="h-full neon-glow">
                   <CardHeader>
                     <CardTitle className="font-[family-name:var(--font-playfair)]">Our Chattogram Office</CardTitle>
                     <CardDescription>Serving the port city and surrounding areas since 2003</CardDescription>
@@ -346,9 +409,9 @@ export default function HomePage() {
               </div>
             </TabsContent>
 
-            <TabsContent value="sylhet" className="mt-8">
+            <TabsContent value="sylhet" className="mt-8 opacity-0 data-[state=active]:opacity-100 transition-opacity duration-300">
               <div className="grid lg:grid-cols-2 gap-6">
-                <Card className="h-full">
+                <Card className="h-full neon-glow">
                   <CardHeader>
                     <CardTitle className="font-[family-name:var(--font-playfair)]">Our Sylhet Office</CardTitle>
                     <CardDescription>Serving Sylhet since 2002 with a dedicated technical team</CardDescription>
@@ -404,75 +467,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Services Overview */}
-      <section id="services" className="py-20 bg-gradient-to-b from-primary/5 via-background to-accent/5">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold font-[family-name:var(--font-playfair)] text-foreground mb-4">
-              Comprehensive Elevator Solutions
-            </h2>
-            <div className="h-1.5 w-16 bg-gradient-to-r from-primary to-accent rounded-full mx-auto"></div>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              From installation to modernization, we provide end-to-end elevator services that meet the highest industry
-              standards.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardHeader>
-                <Building2 className="h-12 w-12 text-primary mb-4" />
-                <CardTitle className="font-[family-name:var(--font-playfair)]">New Installation</CardTitle>
-                <CardDescription>
-                  State-of-the-art elevator systems designed for modern commercial buildings
-                </CardDescription>
-              </CardHeader>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardHeader>
-                <Wrench className="h-12 w-12 text-primary mb-4" />
-                <CardTitle className="font-[family-name:var(--font-playfair)]">Maintenance & Repair</CardTitle>
-                <CardDescription>24/7 maintenance services ensuring optimal performance and safety</CardDescription>
-              </CardHeader>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardHeader>
-                <Zap className="h-12 w-12 text-primary mb-4" />
-                <CardTitle className="font-[family-name:var(--font-playfair)]">Modernization</CardTitle>
-                <CardDescription>
-                  Upgrade existing elevators with cutting-edge technology and efficiency
-                </CardDescription>
-              </CardHeader>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardHeader>
-                <Shield className="h-12 w-12 text-primary mb-4" />
-                <CardTitle className="font-[family-name:var(--font-playfair)]">Safety Inspections</CardTitle>
-                <CardDescription>Comprehensive safety audits and compliance certifications</CardDescription>
-              </CardHeader>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardHeader>
-                <Users className="h-12 w-12 text-primary mb-4" />
-                <CardTitle className="font-[family-name:var(--font-playfair)]">Consulting Services</CardTitle>
-                <CardDescription>Expert guidance on elevator planning and building integration</CardDescription>
-              </CardHeader>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardHeader>
-                <Award className="h-12 w-12 text-primary mb-4" />
-                <CardTitle className="font-[family-name:var(--font-playfair)]">Emergency Response</CardTitle>
-                <CardDescription>Rapid response team available 24/7 for emergency situations</CardDescription>
-              </CardHeader>
-            </Card>
-          </div>
-        </div>
-      </section>
+      
 
       {/* Client Portfolio */}
       <section className="py-20 bg-gradient-to-br from-background via-primary/5 to-accent/5">
@@ -488,45 +483,51 @@ export default function HomePage() {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <Card>
-              <CardHeader>
-                <img
-                  src="/modern-glass-office.png"
-                  alt="Corporate Tower Project"
-                  className="w-full h-48 object-cover rounded-t-lg"
-                />
-                <CardTitle className="font-[family-name:var(--font-playfair)]">Global Financial Tower</CardTitle>
-                <CardDescription>
-                  48-floor installation with high-speed elevators for a Fortune 100 financial institution
-                </CardDescription>
-              </CardHeader>
-            </Card>
+            <Reveal>
+              <Card>
+                <CardHeader>
+                  <img
+                    src="/modern-glass-office.png"
+                    alt="Corporate Tower Project"
+                    className="w-full h-48 object-cover rounded-t-lg transition-transform duration-500 will-change-transform hover:scale-105"
+                  />
+                  <CardTitle className="font-[family-name:var(--font-playfair)]">Global Financial Tower</CardTitle>
+                  <CardDescription>
+                    48-floor installation with high-speed elevators for a Fortune 100 financial institution
+                  </CardDescription>
+                </CardHeader>
+              </Card>
+            </Reveal>
 
-            <Card>
-              <CardHeader>
-                <img
-                  src="/luxury-hotel-lobby-elevators.png"
-                  alt="Luxury Hotel Project"
-                  className="w-full h-48 object-cover rounded-t-lg"
-                />
-                <CardTitle className="font-[family-name:var(--font-playfair)]">Premium Hotel Chain</CardTitle>
-                <CardDescription>Modernization of 12 elevators across multiple luxury hotel properties</CardDescription>
-              </CardHeader>
-            </Card>
+            <Reveal delayMs={120}>
+              <Card>
+                <CardHeader>
+                  <img
+                    src="/luxury-hotel-lobby-elevators.png"
+                    alt="Luxury Hotel Project"
+                    className="w-full h-48 object-cover rounded-t-lg transition-transform duration-500 will-change-transform hover:scale-105"
+                  />
+                  <CardTitle className="font-[family-name:var(--font-playfair)]">Premium Hotel Chain</CardTitle>
+                  <CardDescription>Modernization of 12 elevators across multiple luxury hotel properties</CardDescription>
+                </CardHeader>
+              </Card>
+            </Reveal>
 
-            <Card>
-              <CardHeader>
-                <img
-                  src="/modern-hospital.png"
-                  alt="Medical Center Project"
-                  className="w-full h-48 object-cover rounded-t-lg"
-                />
-                <CardTitle className="font-[family-name:var(--font-playfair)]">Medical Center Complex</CardTitle>
-                <CardDescription>
-                  Specialized medical elevators with advanced safety features for patient transport
-                </CardDescription>
-              </CardHeader>
-            </Card>
+            <Reveal delayMs={240}>
+              <Card>
+                <CardHeader>
+                  <img
+                    src="/modern-hospital.png"
+                    alt="Medical Center Project"
+                    className="w-full h-48 object-cover rounded-t-lg transition-transform duration-500 will-change-transform hover:scale-105"
+                  />
+                  <CardTitle className="font-[family-name:var(--font-playfair)]">Medical Center Complex</CardTitle>
+                  <CardDescription>
+                    Specialized medical elevators with advanced safety features for patient transport
+                  </CardDescription>
+                </CardHeader>
+              </Card>
+            </Reveal>
           </div>
         </div>
       </section>

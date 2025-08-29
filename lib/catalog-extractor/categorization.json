@@ -1,0 +1,711 @@
+{
+  "instructions": "Move images from uncategorized to appropriate categories",
+  "categories": {
+    "floor": {
+      "name": "Floor Materials",
+      "images": []
+    },
+    "ceiling": {
+      "name": "Ceiling Designs",
+      "images": []
+    },
+    "cop": {
+      "name": "Car Operating Panel",
+      "images": []
+    },
+    "lop": {
+      "name": "Landing Operating Panel",
+      "images": []
+    },
+    "handrail": {
+      "name": "Handrails",
+      "images": []
+    },
+    "lighting": {
+      "name": "Lighting Systems",
+      "images": []
+    },
+    "doors": {
+      "name": "Door Systems",
+      "images": []
+    },
+    "control_cabinet": {
+      "name": "Control Systems",
+      "images": []
+    },
+    "safety": {
+      "name": "Safety Devices",
+      "images": []
+    },
+    "misc": {
+      "name": "Miscellaneous",
+      "images": []
+    }
+  },
+  "uncategorized": [
+    {
+      "id": 1,
+      "filename": "catalog_001.png",
+      "path": "/catalog-images/catalog_001.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image1.png"
+    },
+    {
+      "id": 2,
+      "filename": "catalog_002.png",
+      "path": "/catalog-images/catalog_002.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image2.png"
+    },
+    {
+      "id": 3,
+      "filename": "catalog_003.jpeg",
+      "path": "/catalog-images/catalog_003.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image3.jpeg"
+    },
+    {
+      "id": 4,
+      "filename": "catalog_004.jpeg",
+      "path": "/catalog-images/catalog_004.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image4.jpeg"
+    },
+    {
+      "id": 5,
+      "filename": "catalog_005.png",
+      "path": "/catalog-images/catalog_005.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image5.png"
+    },
+    {
+      "id": 6,
+      "filename": "catalog_006.png",
+      "path": "/catalog-images/catalog_006.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image6.png"
+    },
+    {
+      "id": 7,
+      "filename": "catalog_007.png",
+      "path": "/catalog-images/catalog_007.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image7.png"
+    },
+    {
+      "id": 8,
+      "filename": "catalog_008.png",
+      "path": "/catalog-images/catalog_008.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image8.png"
+    },
+    {
+      "id": 9,
+      "filename": "catalog_009.png",
+      "path": "/catalog-images/catalog_009.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image9.png"
+    },
+    {
+      "id": 10,
+      "filename": "catalog_010.png",
+      "path": "/catalog-images/catalog_010.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image10.png"
+    },
+    {
+      "id": 11,
+      "filename": "catalog_011.png",
+      "path": "/catalog-images/catalog_011.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image11.png"
+    },
+    {
+      "id": 12,
+      "filename": "catalog_012.png",
+      "path": "/catalog-images/catalog_012.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image12.png"
+    },
+    {
+      "id": 13,
+      "filename": "catalog_013.png",
+      "path": "/catalog-images/catalog_013.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image13.png"
+    },
+    {
+      "id": 14,
+      "filename": "catalog_014.png",
+      "path": "/catalog-images/catalog_014.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image14.png"
+    },
+    {
+      "id": 15,
+      "filename": "catalog_015.png",
+      "path": "/catalog-images/catalog_015.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image15.png"
+    },
+    {
+      "id": 16,
+      "filename": "catalog_016.png",
+      "path": "/catalog-images/catalog_016.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image16.png"
+    },
+    {
+      "id": 17,
+      "filename": "catalog_017.jpeg",
+      "path": "/catalog-images/catalog_017.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image17.jpeg"
+    },
+    {
+      "id": 18,
+      "filename": "catalog_018.png",
+      "path": "/catalog-images/catalog_018.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image18.png"
+    },
+    {
+      "id": 19,
+      "filename": "catalog_019.jpeg",
+      "path": "/catalog-images/catalog_019.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image19.jpeg"
+    },
+    {
+      "id": 20,
+      "filename": "catalog_020.png",
+      "path": "/catalog-images/catalog_020.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image20.png"
+    },
+    {
+      "id": 21,
+      "filename": "catalog_021.png",
+      "path": "/catalog-images/catalog_021.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image21.png"
+    },
+    {
+      "id": 22,
+      "filename": "catalog_022.png",
+      "path": "/catalog-images/catalog_022.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image22.png"
+    },
+    {
+      "id": 23,
+      "filename": "catalog_023.png",
+      "path": "/catalog-images/catalog_023.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image23.png"
+    },
+    {
+      "id": 24,
+      "filename": "catalog_024.jpeg",
+      "path": "/catalog-images/catalog_024.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image24.jpeg"
+    },
+    {
+      "id": 25,
+      "filename": "catalog_025.png",
+      "path": "/catalog-images/catalog_025.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image25.png"
+    },
+    {
+      "id": 26,
+      "filename": "catalog_026.png",
+      "path": "/catalog-images/catalog_026.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image26.png"
+    },
+    {
+      "id": 27,
+      "filename": "catalog_027.png",
+      "path": "/catalog-images/catalog_027.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image27.png"
+    },
+    {
+      "id": 28,
+      "filename": "catalog_028.png",
+      "path": "/catalog-images/catalog_028.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image28.png"
+    },
+    {
+      "id": 29,
+      "filename": "catalog_029.png",
+      "path": "/catalog-images/catalog_029.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image29.png"
+    },
+    {
+      "id": 30,
+      "filename": "catalog_030.jpeg",
+      "path": "/catalog-images/catalog_030.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image30.jpeg"
+    },
+    {
+      "id": 31,
+      "filename": "catalog_031.png",
+      "path": "/catalog-images/catalog_031.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image31.png"
+    },
+    {
+      "id": 32,
+      "filename": "catalog_032.png",
+      "path": "/catalog-images/catalog_032.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image32.png"
+    },
+    {
+      "id": 33,
+      "filename": "catalog_033.png",
+      "path": "/catalog-images/catalog_033.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image33.png"
+    },
+    {
+      "id": 34,
+      "filename": "catalog_034.png",
+      "path": "/catalog-images/catalog_034.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image35.png"
+    },
+    {
+      "id": 35,
+      "filename": "catalog_035.jpg",
+      "path": "/catalog-images/catalog_035.jpg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image36.jpg"
+    },
+    {
+      "id": 36,
+      "filename": "catalog_036.jpg",
+      "path": "/catalog-images/catalog_036.jpg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image37.jpg"
+    },
+    {
+      "id": 37,
+      "filename": "catalog_037.jpg",
+      "path": "/catalog-images/catalog_037.jpg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image38.jpg"
+    },
+    {
+      "id": 38,
+      "filename": "catalog_038.jpg",
+      "path": "/catalog-images/catalog_038.jpg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image39.jpg"
+    },
+    {
+      "id": 39,
+      "filename": "catalog_039.jpg",
+      "path": "/catalog-images/catalog_039.jpg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image40.jpg"
+    },
+    {
+      "id": 40,
+      "filename": "catalog_040.png",
+      "path": "/catalog-images/catalog_040.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image41.png"
+    },
+    {
+      "id": 41,
+      "filename": "catalog_041.jpeg",
+      "path": "/catalog-images/catalog_041.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image42.jpeg"
+    },
+    {
+      "id": 42,
+      "filename": "catalog_042.png",
+      "path": "/catalog-images/catalog_042.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image43.png"
+    },
+    {
+      "id": 43,
+      "filename": "catalog_043.jpeg",
+      "path": "/catalog-images/catalog_043.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image44.jpeg"
+    },
+    {
+      "id": 44,
+      "filename": "catalog_044.jpeg",
+      "path": "/catalog-images/catalog_044.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image45.jpeg"
+    },
+    {
+      "id": 45,
+      "filename": "catalog_045.jpeg",
+      "path": "/catalog-images/catalog_045.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image46.jpeg"
+    },
+    {
+      "id": 46,
+      "filename": "catalog_046.jpeg",
+      "path": "/catalog-images/catalog_046.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image47.jpeg"
+    },
+    {
+      "id": 47,
+      "filename": "catalog_047.jpeg",
+      "path": "/catalog-images/catalog_047.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image48.jpeg"
+    },
+    {
+      "id": 48,
+      "filename": "catalog_048.png",
+      "path": "/catalog-images/catalog_048.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image49.png"
+    },
+    {
+      "id": 49,
+      "filename": "catalog_049.png",
+      "path": "/catalog-images/catalog_049.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image50.png"
+    },
+    {
+      "id": 50,
+      "filename": "catalog_050.jpeg",
+      "path": "/catalog-images/catalog_050.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image51.jpeg"
+    },
+    {
+      "id": 51,
+      "filename": "catalog_051.jpeg",
+      "path": "/catalog-images/catalog_051.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image52.jpeg"
+    },
+    {
+      "id": 52,
+      "filename": "catalog_052.png",
+      "path": "/catalog-images/catalog_052.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image53.png"
+    },
+    {
+      "id": 53,
+      "filename": "catalog_053.png",
+      "path": "/catalog-images/catalog_053.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image54.png"
+    },
+    {
+      "id": 54,
+      "filename": "catalog_054.png",
+      "path": "/catalog-images/catalog_054.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image55.png"
+    },
+    {
+      "id": 55,
+      "filename": "catalog_055.jpeg",
+      "path": "/catalog-images/catalog_055.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image56.jpeg"
+    },
+    {
+      "id": 56,
+      "filename": "catalog_056.jpeg",
+      "path": "/catalog-images/catalog_056.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image57.jpeg"
+    },
+    {
+      "id": 57,
+      "filename": "catalog_057.png",
+      "path": "/catalog-images/catalog_057.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image58.png"
+    },
+    {
+      "id": 58,
+      "filename": "catalog_058.jpeg",
+      "path": "/catalog-images/catalog_058.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image59.jpeg"
+    },
+    {
+      "id": 59,
+      "filename": "catalog_059.png",
+      "path": "/catalog-images/catalog_059.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image60.png"
+    },
+    {
+      "id": 60,
+      "filename": "catalog_060.png",
+      "path": "/catalog-images/catalog_060.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image61.png"
+    },
+    {
+      "id": 61,
+      "filename": "catalog_061.jpeg",
+      "path": "/catalog-images/catalog_061.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image62.jpeg"
+    },
+    {
+      "id": 62,
+      "filename": "catalog_062.jpeg",
+      "path": "/catalog-images/catalog_062.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image63.jpeg"
+    },
+    {
+      "id": 63,
+      "filename": "catalog_063.png",
+      "path": "/catalog-images/catalog_063.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image64.png"
+    },
+    {
+      "id": 64,
+      "filename": "catalog_064.png",
+      "path": "/catalog-images/catalog_064.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image65.png"
+    },
+    {
+      "id": 65,
+      "filename": "catalog_065.png",
+      "path": "/catalog-images/catalog_065.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image66.png"
+    },
+    {
+      "id": 66,
+      "filename": "catalog_066.jpeg",
+      "path": "/catalog-images/catalog_066.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image67.jpeg"
+    },
+    {
+      "id": 67,
+      "filename": "catalog_067.png",
+      "path": "/catalog-images/catalog_067.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image68.png"
+    },
+    {
+      "id": 68,
+      "filename": "catalog_068.jpeg",
+      "path": "/catalog-images/catalog_068.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image70.jpeg"
+    },
+    {
+      "id": 69,
+      "filename": "catalog_069.png",
+      "path": "/catalog-images/catalog_069.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image71.png"
+    },
+    {
+      "id": 70,
+      "filename": "catalog_070.jpeg",
+      "path": "/catalog-images/catalog_070.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image72.jpeg"
+    },
+    {
+      "id": 71,
+      "filename": "catalog_071.jpeg",
+      "path": "/catalog-images/catalog_071.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image73.jpeg"
+    },
+    {
+      "id": 72,
+      "filename": "catalog_072.jpeg",
+      "path": "/catalog-images/catalog_072.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image74.jpeg"
+    },
+    {
+      "id": 73,
+      "filename": "catalog_073.jpeg",
+      "path": "/catalog-images/catalog_073.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image75.jpeg"
+    },
+    {
+      "id": 74,
+      "filename": "catalog_074.jpeg",
+      "path": "/catalog-images/catalog_074.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image76.jpeg"
+    },
+    {
+      "id": 75,
+      "filename": "catalog_075.jpeg",
+      "path": "/catalog-images/catalog_075.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image77.jpeg"
+    },
+    {
+      "id": 76,
+      "filename": "catalog_076.jpeg",
+      "path": "/catalog-images/catalog_076.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image78.jpeg"
+    },
+    {
+      "id": 77,
+      "filename": "catalog_077.jpeg",
+      "path": "/catalog-images/catalog_077.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image79.jpeg"
+    },
+    {
+      "id": 78,
+      "filename": "catalog_078.jpeg",
+      "path": "/catalog-images/catalog_078.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image69.jpeg"
+    },
+    {
+      "id": 79,
+      "filename": "catalog_079.jpeg",
+      "path": "/catalog-images/catalog_079.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image80.jpeg"
+    },
+    {
+      "id": 80,
+      "filename": "catalog_080.jpeg",
+      "path": "/catalog-images/catalog_080.jpeg",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image32.jpeg"
+    },
+    {
+      "id": 81,
+      "filename": "catalog_081.png",
+      "path": "/catalog-images/catalog_081.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image34.png"
+    },
+    {
+      "id": 82,
+      "filename": "catalog_082.png",
+      "path": "/catalog-images/catalog_082.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image39.png"
+    },
+    {
+      "id": 83,
+      "filename": "catalog_083.png",
+      "path": "/catalog-images/catalog_083.png",
+      "category": "uncategorized",
+      "component_type": null,
+      "original_name": "word/media/image530.png"
+    }
+  ]
+}
